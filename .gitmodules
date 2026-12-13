@@ -39,7 +39,7 @@
 	url = https://github.com/Azure/sonic-platform-common.msft
 [submodule "src/sonic-platform-daemons"]
 	path = src/sonic-platform-daemons
-	url = https://github.com/Azure/sonic-platform-daemons.msft
+	url = https://github.com/nexthop-ai/sonic-platform-daemons
 [submodule "src/sonic-platform-pde"]
 	path = src/sonic-platform-pde
 	url = https://github.com/sonic-net/sonic-platform-pdk-pde
@@ -149,7 +149,7 @@
 	url = https://github.com/sonic-net/sonic-alpine/
 [submodule "src/sonic-redfish"]
 	path = src/sonic-redfish
-	url = https://github.com/sonic-net/sonic-redfish
+	url = https://github.com/nexthop-ai/sonic-redfish
 	branch = master
 [submodule "platform/aspeed/sonic-platform-modules-arista"]
 	path = platform/aspeed/sonic-platform-modules-arista
